@@ -40,7 +40,7 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=J-esli-n&theme=github_dark&hide_border=false" alt="GitHub streak">
+  <img src="https://streak-stats.demolab.com?user=J-esli-n&theme=github-dark&hide_border=false" alt="GitHub streak">
 </p>
 
 <p align="center">
