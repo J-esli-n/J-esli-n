@@ -34,8 +34,20 @@
 
 ## 🚀 Featured Projects
 
-- 👁️ **Eye Blink-Controlled Virtual Keyboard** — An assistive interface designed to enable text input through eye-blink detection.
-- 🛒 **Microservices-Based E-Commerce Platform** — A scalable e-commerce application designed using a microservices architecture.
+- 🚦 [**Emergency Vehicle Green Wave**](https://github.com/J-esli-n/Emergency_Vehicle_Green_Wave_Based_On_Intelligent_Transportation_System) — An intelligent traffic-management prototype that plans routes and coordinates signals to prioritize emergency vehicles.
+- 🎓 [**CampusConnect**](https://github.com/J-esli-n/CampusConnect) — A responsive campus portal for announcements, events, schedules, student resources, and clubs.
+- 🧠 [**FindLater**](https://github.com/J-esli-n/Build) — A personal memory inbox for saving and searching items, links, and notes.
+- 📈 [**Sentipipe**](https://github.com/J-esli-n/Sentiment_Price_Prediction_Agent) — A Python pipeline that forecasts market prices using social sentiment, news, and historical data.
+- 🧮 [**Advanced Algorithms**](https://github.com/J-esli-n/advanced-algorithms) — Python implementations and examples of algorithms, including Johnson's all-pairs shortest-path algorithm.
+- 🤖 [**Machine Learning Projects**](https://github.com/J-esli-n/ML-projects) — Machine-learning exercises, including a Candidate Elimination implementation.
+- 👤 [**Face Recognition System**](https://github.com/J-esli-n/Face-Recognition-Ssytem) — A Python and OpenCV application for recognizing faces from a webcam.
+- 👁️ [**OptiBlink**](https://github.com/J-esli-n/OptiBlink) — A blink-based assistive text-input system with Morse-code input and emergency SOS support (fork).
+- 💼 [**Portfolio**](https://github.com/J-esli-n/portfolio) — A personal portfolio built with HTML, CSS, and React.
+- 🌦️ [**WeatherNow**](https://github.com/J-esli-n/WeatherNow) — A weather application displaying conditions such as humidity and wind speed.
+- 📺 [**Netflix & Prime Video Power BI Dashboard**](https://github.com/J-esli-n/MicrosoftElevate_PowerBI_INTERNSHIP) — An interactive dashboard exploring content, genres, ratings, and release-year trends.
+- 🚑 [**Smart Ambulance Patient Monitoring**](https://github.com/J-esli-n/Gray-Mobility-AI-ML-Engineer-Intern-Assignment) — A FastAPI and machine-learning system that analyzes patient vitals and detects anomalies during transport.
+- 📊 [**Employee Data Analytics Report**](https://github.com/J-esli-n/Data-Analytics-Report-Using-Power-BI) — A Power BI report built from employee sample data.
+- 🚆 [**Train Stop Animation (TCAS)**](https://github.com/J-esli-n/TCAS) — An HTML animation illustrating how train stops work.
 
 ## 📊 GitHub Stats
 
