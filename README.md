@@ -44,7 +44,6 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=J-esli-n&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub stats">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=J-esli-n&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top languages">
 </p>
 
@@ -59,7 +58,3 @@ GitHub automatically displays achievements on your profile.
 
 [![Holopin badges](https://holopin.me/YOUR_HOLOPIN_USERNAME)](https://holopin.me/YOUR_HOLOPIN_USERNAME)
 -->
-
-<p align="center">
-  <i>Thanks for visiting my profile!</i>
-</p>
