@@ -1,7 +1,7 @@
 # Hi there 👋
 
 <!-- Replace YOUR_NAME with your name. -->
-<h1 align="center">Hi, I'm <b>YOUR_NAME</b></h1>
+<h1 align="center">Hi, I'm <b>JESLIN PHILIP</b></h1>
 
 <!-- Replace the text below with your one-line introduction. -->
 <p align="center">
