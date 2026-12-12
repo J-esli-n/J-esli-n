@@ -10,7 +10,7 @@
 
 <p align="center">
   <!-- Replace YOUR_GITHUB_USERNAME in the profile-view URL. -->
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views">
+  <img src="https://github.com/J-esli-n" alt="Profile views">
 </p>
 
 ---
