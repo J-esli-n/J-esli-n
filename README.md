@@ -17,7 +17,7 @@
 - 📍 **Location:** Bengaluru, India
 - 📫 **Email:** [jeslinphilip001@gmail.com](mailto:jeslinphilip001@gmail.com)
 - 🚀 **Interests:** Building impactful applications, solving complex problems, and learning new technologies
-- 🎭 **Beyond technology:** Bharatanatyam and guitar
+- 🎭 **Beyond technology:** Bharatanatyam and Guitar
 
 ## 🌐 Connect with Me
 
